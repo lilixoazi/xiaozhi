@@ -1,0 +1,47 @@
+# ========================== Keil MDK-ARM Build Output ==========================
+MDK-ARM/mygithub1/
+MDK-ARM/RTE/
+MDK-ARM/DebugConfig/
+
+# Keil user-specific files
+MDK-ARM/*.uvguix.*
+MDK-ARM/*.uvoptx
+*.uvguix.*
+
+# Keil listings
+*.lst
+*.map
+*.htm
+*.build_log.htm
+*.lnp
+*.dep
+*.iex
+*.axf
+*.crf
+*.d
+
+# ========================== STM32CubeMX ==========================
+.mxproject
+
+# ========================== Editor / IDE ==========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ========================== OS ==========================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ========================== Build Artifacts ==========================
+build/
+out/
+*.o
+*.obj
+*.elf
+*.hex
+*.bin
+*.a
+*.lib
